@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio Mahasiswa | Robby Dwi Cahyadi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Mengambil CSS dari folder assets -->
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <div class="nav-container">
+      <a href="#" class="logo">Robby<span>.dev</span></a>
+      <nav class="nav-links">
+        <a href="#tentang">Tentang</a>
+        <a href="#keterampilan">Keterampilan</a>
+        <a href="#karya">Karya & Proyek</a>
+        <button class="theme-btn" id="themeToggle" type="button" aria-pressed="false">🌙 Mode Gelap</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- 1. Perkenalan Singkat -->
+    <section id="tentang" class="hero">
+      <div>
+        <span class="badge">Portofolio Mahasiswa • S1 Informatika</span>
+        <h1>Halo, Saya <span>Robby Dwi Cahyadi</span></h1>
+        <p>
+          Mahasiswa Program Studi Informatika di Universitas Satya Terra Bhinneka (NIM: 2403311066, Kelas IF-C Pagi). 
+          Saya memiliki fokus pada pengembangan aplikasi web modern, perancangan antarmuka (UI/UX), serta pemrograman aplikasi mobile berbasis Flutter.
+        </p>
+        <div class="hero-buttons">
+          <a href="#karya" class="btn-primary">Jelajahi Karya Saya</a>
+          <a href="mailto:robydwicahyadi@gmail.com" class="btn-outline">Hubungi via Email</a>
+        </div>
+      </div>
+
+      <aside class="profile-card">
+        <div class="profile-header">
+          <!-- Mengambil foto profil dari folder assets -->
+          <img src="assets/profil.jpg" alt="Robby Dwi Cahyadi" class="avatar" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="avatar" style="display:none;">RD</div>
+          <div class="profile-meta">
+            <h3>Robby Dwi Cahyadi</h3>
+            <span>NIM: 2403311066 • IF-C Pagi</span>
+          </div>
+        </div>
+        <ul class="profile-details">
+          <li><strong>Kampus:</strong> Universitas Satya Terra Bhinneka</li>
+          <li><strong>Minat:</strong> Web Development, UI/UX & Mobile App</li>
+          <li><strong>Domisili:</strong> Medan, Sumatera Utara</li>
+          <li><strong>Email:</strong> robydwicahyadi@gmail.com</li>
+          <li><strong>Telepon:</strong> 081264242997</li>
+        </ul>
+        <div class="contact-pills">
+          <a href="mailto:robydwicahyadi@gmail.com" class="pill">✉️ Email</a>
+          <a href="tel:081264242997" class="pill">📞 Telepon</a>
+          <a href="https://github.com/Robbydwicahyadi" target="_blank" class="pill">💻 GitHub</a>
+          <a href="https://instagram.com/rbby_16" target="_blank" rel="noopener noreferrer" class="pill">📷 Instagram</a>
+        </div>
+      </aside>
+    </section>
+
+    <!-- 2. Daftar Keterampilan -->
+    <section id="keterampilan">
+      <div class="section-header">
+        <h2>Daftar Keterampilan</h2>
+        <p>Teknologi dan keahlian utama yang saya kuasai selama perkuliahan dan proyek mandiri.</p>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-top">
+            <h4>HTML5, CSS3 & JavaScript</h4>
+            <span class="skill-level">90%</span>
+          </div>
+          <p>Membangun website responsif, semantik, dan interaktif dengan DOM manipulation modern.</p>
+          <div class="progress-bar"><div class="progress-fill" style="width: 90%;"></div></div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-top">
+            <h4>UI/UX & Desain Grafis</h4>
+            <span class="skill-level">85%</span>
+          </div>
+          <p>Perancangan wireframe, prototipe aplikasi, sistem desain, dan tipografi modern di Figma.</p>
+          <div class="progress-bar"><div class="progress-fill" style="width: 85%;"></div></div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-top">
+            <h4>Flutter & Dart</h4>
+            <span class="skill-level">82%</span>
+          </div>
+          <p>Pengembangan antarmuka aplikasi mobile lintas platform menggunakan Material 3.</p>
+          <div class="progress-bar"><div class="progress-fill" style="width: 82%;"></div></div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-top">
+            <h4>Git, GitHub & Cloud Deploy</h4>
+            <span class="skill-level">88%</span>
+          </div>
+          <p>Manajemen versi kode, kolaborasi repositori, serta deployment otomatis melalui Vercel.</p>
+          <div class="progress-bar"><div class="progress-fill" style="width: 88%;"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Minimal 3 Karya / Proyek + Fitur JavaScript Filter -->
+    <section id="karya">
+      <div class="section-header">
+        <h2>Karya & Proyek Pilihan</h2>
+        <p>Gunakan tombol filter kategori atau kotak pencarian di bawah ini untuk menyaring karya.</p>
+      </div>
+
+      <div class="filter-controls">
+        <div class="filter-buttons" id="filterButtons">
+          <button class="filter-btn active" data-filter="all">Semua (6)</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+          <button class="filter-btn" data-filter="desain">Desain</button>
+          <button class="filter-btn" data-filter="pemrograman">Pemrograman</button>
+        </div>
+        <input type="search" id="searchInput" class="search-input" placeholder="Cari judul karya..." aria-label="Cari judul karya" />
+      </div>
+
+      <div class="projects-grid" id="projectsGrid"></div>
+    </section>
+  </main>
+
+  <!-- Modal Detail Proyek -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-box">
+      <div class="modal-top">
+        <span class="badge" id="modalCategory" style="margin-bottom:0;">Kategori</span>
+        <button class="close-modal" id="closeModal" type="button" aria-label="Tutup detail proyek">✕</button>
+      </div>
+      <h3 id="modalTitle" style="font-size:1.35rem; margin-bottom:0.6rem;">Judul Proyek</h3>
+      <p id="modalDesc" style="color:var(--text-secondary); font-size:0.94rem; margin-bottom:1rem;"></p>
+      <div style="background:var(--bg-main); padding:0.9rem; border-radius:12px; font-size:0.86rem;">
+        <strong>Teknologi & Tools:</strong> <span id="modalTech"></span>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 Robby Dwi Cahyadi (2403311066) • Universitas Satya Terra Bhinneka</p>
+  </footer>
+
+  <!-- Mengambil JavaScript dari folder assets -->
+  <script src="assets/script.js"></script>
+</body>
+</html>
